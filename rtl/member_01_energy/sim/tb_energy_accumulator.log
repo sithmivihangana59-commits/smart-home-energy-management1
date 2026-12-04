@@ -1,0 +1,9 @@
+PASS: Test 1 - reset clears energy (energy=0 mJ)
+PASS: Test 2 - one sample (energy=230000 mJ)
+PASS: Test 3 - three separate samples (energy=690000 mJ)
+PASS: Test 4 - disabled sample holds energy (energy=690000 mJ)
+PASS: Test 5 - reset takes priority (energy=0 mJ)
+PASS: Test 6 - accumulation after reset (energy=230000 mJ)
+PASS: Test 7 - overflow saturates (energy=18446744073709551615 mJ)
+TOTAL: 7 passed, 0 failed
+C:\Users\sithm\Desktop\smart-home-energy-management\rtl\member_01_energy\tb\tb_energy_accumulator.v:124: $finish called at 210000 (1ps)

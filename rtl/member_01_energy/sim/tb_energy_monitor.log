@@ -1,0 +1,11 @@
+PASS: Test 1 - reset clears energy
+PASS: Test 2 - voltage and current pass-through
+PASS: Test 3 - power calculation
+PASS: Test 4 - first energy sample
+PASS: Test 5 - second energy sample
+PASS: Test 6 - changed voltage and current
+PASS: Test 7 - third energy sample
+PASS: Test 8 - energy holds while sampling is disabled
+PASS: Test 9 - reset during operation
+TOTAL: 9 passed, 0 failed
+C:\Users\sithm\Desktop\smart-home-energy-management\rtl\member_01_energy\tb\tb_energy_monitor.v:170: $finish called at 130000 (1ps)
